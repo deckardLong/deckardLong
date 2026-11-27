@@ -38,12 +38,21 @@
       @keyframes draw   { to { stroke-dashoffset: 0; } }
       @keyframes breathe{ 0%,100% { opacity: .45; } 50% { opacity: .9; } }
 
-      @media (prefers-reduced-motion: reduce) {
-        * { animation: none !important; }
-        .hello, .name, .role, .slogan, .tag { opacity: 1 !important; }
-        .rule { stroke-dashoffset: 0 !important; }
-        #signals { display: none !important; }
-      }
+      /* signals: input (x=900) -> hidden (x=1000) -> output (x=1100) */
+      .sig   { opacity: 0; animation-duration: 3s; animation-timing-function: linear; animation-iteration-count: infinite; animation-fill-mode: both; }
+      .s1 { animation-name: p1; animation-delay: 0s; }
+      .s2 { animation-name: p2; animation-delay: .5s; }
+      .s3 { animation-name: p3; animation-delay: 1s; }
+      .s4 { animation-name: p4; animation-delay: 1.5s; }
+      .s5 { animation-name: p5; animation-delay: 2s; }
+      .s6 { animation-name: p6; animation-delay: 2.5s; }
+      @keyframes p1 { 0% { transform: translate(900px,90px);  opacity: 0; } 10% { opacity: 1; } 50% { transform: translate(1000px,70px); }  90% { opacity: 1; } 100% { transform: translate(1100px,130px); opacity: 0; } }
+      @keyframes p2 { 0% { transform: translate(900px,170px); opacity: 0; } 10% { opacity: 1; } 50% { transform: translate(1000px,170px); } 90% { opacity: 1; } 100% { transform: translate(1100px,220px); opacity: 0; } }
+      @keyframes p3 { 0% { transform: translate(900px,250px); opacity: 0; } 10% { opacity: 1; } 50% { transform: translate(1000px,270px); } 90% { opacity: 1; } 100% { transform: translate(1100px,220px); opacity: 0; } }
+      @keyframes p4 { 0% { transform: translate(900px,90px);  opacity: 0; } 10% { opacity: 1; } 50% { transform: translate(1000px,170px); } 90% { opacity: 1; } 100% { transform: translate(1100px,130px); opacity: 0; } }
+      @keyframes p5 { 0% { transform: translate(900px,250px); opacity: 0; } 10% { opacity: 1; } 50% { transform: translate(1000px,170px); } 90% { opacity: 1; } 100% { transform: translate(1100px,130px); opacity: 0; } }
+      @keyframes p6 { 0% { transform: translate(900px,170px); opacity: 0; } 10% { opacity: 1; } 50% { transform: translate(1000px,270px); } 90% { opacity: 1; } 100% { transform: translate(1100px,220px); opacity: 0; } }
+
     </style>
   </defs>
 
@@ -72,36 +81,12 @@
 
     <!-- signals travelling input → hidden → output -->
     <g id="signals">
-      <g opacity="0">
-        <circle r="7" fill="#B08D57" opacity="0.2"/><circle r="3.5" fill="#B08D57"/>
-        <animateMotion dur="3s" begin="0s" repeatCount="indefinite" path="M900 90 L1000 70 L1100 130"/>
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="3s" begin="0s" repeatCount="indefinite"/>
-      </g>
-      <g opacity="0">
-        <circle r="7" fill="#4A7BA7" opacity="0.2"/><circle r="3.5" fill="#4A7BA7"/>
-        <animateMotion dur="3s" begin="0.5s" repeatCount="indefinite" path="M900 170 L1000 170 L1100 220"/>
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="3s" begin="0.5s" repeatCount="indefinite"/>
-      </g>
-      <g opacity="0">
-        <circle r="7" fill="#B08D57" opacity="0.2"/><circle r="3.5" fill="#B08D57"/>
-        <animateMotion dur="3s" begin="1s" repeatCount="indefinite" path="M900 250 L1000 270 L1100 220"/>
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="3s" begin="1s" repeatCount="indefinite"/>
-      </g>
-      <g opacity="0">
-        <circle r="7" fill="#4A7BA7" opacity="0.2"/><circle r="3.5" fill="#4A7BA7"/>
-        <animateMotion dur="3s" begin="1.5s" repeatCount="indefinite" path="M900 90 L1000 170 L1100 130"/>
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="3s" begin="1.5s" repeatCount="indefinite"/>
-      </g>
-      <g opacity="0">
-        <circle r="7" fill="#B08D57" opacity="0.2"/><circle r="3.5" fill="#B08D57"/>
-        <animateMotion dur="3s" begin="2s" repeatCount="indefinite" path="M900 250 L1000 170 L1100 130"/>
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="3s" begin="2s" repeatCount="indefinite"/>
-      </g>
-      <g opacity="0">
-        <circle r="7" fill="#4A7BA7" opacity="0.2"/><circle r="3.5" fill="#4A7BA7"/>
-        <animateMotion dur="3s" begin="2.5s" repeatCount="indefinite" path="M900 170 L1000 270 L1100 220"/>
-        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="3s" begin="2.5s" repeatCount="indefinite"/>
-      </g>
+      <g class="sig s1"><circle r="7" fill="#B08D57" opacity="0.2"/><circle r="3.5" fill="#B08D57"/></g>
+      <g class="sig s2"><circle r="7" fill="#4A7BA7" opacity="0.2"/><circle r="3.5" fill="#4A7BA7"/></g>
+      <g class="sig s3"><circle r="7" fill="#B08D57" opacity="0.2"/><circle r="3.5" fill="#B08D57"/></g>
+      <g class="sig s4"><circle r="7" fill="#4A7BA7" opacity="0.2"/><circle r="3.5" fill="#4A7BA7"/></g>
+      <g class="sig s5"><circle r="7" fill="#B08D57" opacity="0.2"/><circle r="3.5" fill="#B08D57"/></g>
+      <g class="sig s6"><circle r="7" fill="#4A7BA7" opacity="0.2"/><circle r="3.5" fill="#4A7BA7"/></g>
     </g>
     <g fill="#FBF9F4" stroke-width="2">
       <circle class="node" cx="900"  cy="90"  r="7" stroke="#1F3A5F"/>
