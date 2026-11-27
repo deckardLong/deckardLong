@@ -58,17 +58,6 @@ class Deckard:
 
 ---
 
-## 🏆 Featured Work
-
-| Project | What it is | Highlights |
-| :--- | :--- | :--- |
-| **[Multilingual Medical Retrieval](https://github.com/deckardLong/multilingual-medical-retrieval)**<br/><sub>Competition · AI Guru Stage 3 (R2AI 2026)</sub> | Retrieves VI / EN / ZH medical documents for Vietnamese queries | bge-m3 dense + sparse in Qdrant, two-tier RRF, bge-reranker-v2-m3, leaderboard-driven tuning |
-| **[AURELIA](https://github.com/deckardLong/medical-multi-agent)**<br/><sub>Medical RAG · Multi-agent</sub> | Multilingual medical RAG & prescription-reading health assistant | ~3M chunks on Qdrant, 3 cross-checking OCR agents, FastAPI + React |
-| **[Research Paper Assistant](https://github.com/deckardLong/research-paper-assistant)**<br/><sub>RAG · Retrieval tuning</sub> | RAG over 2,267 arXiv papers with an evaluation pipeline | Hybrid BM25 + dense + reranking, RAGAS benchmark, LangGraph |
-| **[Vietnamese AI Text Detector](https://github.com/deckardLong/ai-content-detection)**<br/><sub>NLP · Explainability</sub> | Human vs. AI-generated Vietnamese text classifier | Fine-tuned BamiBERT (93% acc, F1 0.93), Captum attributions |
-
----
-
 ## 📊 GitHub Stats
 
 <p align="center">
