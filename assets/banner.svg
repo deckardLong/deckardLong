@@ -39,7 +39,10 @@
       @keyframes breathe{ 0%,100% { opacity: .45; } 50% { opacity: .9; } }
 
       @media (prefers-reduced-motion: reduce) {
-        * { animation: none !important; opacity: 1 !important; stroke-dashoffset: 0 !important; }
+        * { animation: none !important; }
+        .hello, .name, .role, .slogan, .tag { opacity: 1 !important; }
+        .rule { stroke-dashoffset: 0 !important; }
+        #signals { display: none !important; }
       }
     </style>
   </defs>
@@ -64,6 +67,41 @@
       <line x1="1000" y1="170" x2="1100" y2="130"/>
       <line x1="1000" y1="170" x2="1100" y2="220"/>
       <line x1="1000" y1="270" x2="1100" y2="220"/>
+      <line x1="900"  y1="170" x2="1000" y2="170"/>
+    </g>
+
+    <!-- signals travelling input → hidden → output -->
+    <g id="signals">
+      <g opacity="0">
+        <circle r="7" fill="#B08D57" opacity="0.2"/><circle r="3.5" fill="#B08D57"/>
+        <animateMotion dur="3s" begin="0s" repeatCount="indefinite" path="M900 90 L1000 70 L1100 130"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="3s" begin="0s" repeatCount="indefinite"/>
+      </g>
+      <g opacity="0">
+        <circle r="7" fill="#4A7BA7" opacity="0.2"/><circle r="3.5" fill="#4A7BA7"/>
+        <animateMotion dur="3s" begin="0.5s" repeatCount="indefinite" path="M900 170 L1000 170 L1100 220"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="3s" begin="0.5s" repeatCount="indefinite"/>
+      </g>
+      <g opacity="0">
+        <circle r="7" fill="#B08D57" opacity="0.2"/><circle r="3.5" fill="#B08D57"/>
+        <animateMotion dur="3s" begin="1s" repeatCount="indefinite" path="M900 250 L1000 270 L1100 220"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="3s" begin="1s" repeatCount="indefinite"/>
+      </g>
+      <g opacity="0">
+        <circle r="7" fill="#4A7BA7" opacity="0.2"/><circle r="3.5" fill="#4A7BA7"/>
+        <animateMotion dur="3s" begin="1.5s" repeatCount="indefinite" path="M900 90 L1000 170 L1100 130"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="3s" begin="1.5s" repeatCount="indefinite"/>
+      </g>
+      <g opacity="0">
+        <circle r="7" fill="#B08D57" opacity="0.2"/><circle r="3.5" fill="#B08D57"/>
+        <animateMotion dur="3s" begin="2s" repeatCount="indefinite" path="M900 250 L1000 170 L1100 130"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="3s" begin="2s" repeatCount="indefinite"/>
+      </g>
+      <g opacity="0">
+        <circle r="7" fill="#4A7BA7" opacity="0.2"/><circle r="3.5" fill="#4A7BA7"/>
+        <animateMotion dur="3s" begin="2.5s" repeatCount="indefinite" path="M900 170 L1000 270 L1100 220"/>
+        <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.1;0.9;1" dur="3s" begin="2.5s" repeatCount="indefinite"/>
+      </g>
     </g>
     <g fill="#FBF9F4" stroke-width="2">
       <circle class="node" cx="900"  cy="90"  r="7" stroke="#1F3A5F"/>

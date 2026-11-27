@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://deckardlong.github.io/"><img src="https://img.shields.io/badge/🌐_Portfolio-deckardlong.github.io-B08D57?style=for-the-badge&labelColor=1F3A5F" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/nguyen-long-280090321/"><img src="https://img.shields.io/badge/LinkedIn-Connect-4A7BA7?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=1F3A5F" alt="LinkedIn"/></a>
-  <a href="https://github.com/deckardLong"><img src="https://img.shields.io/badge/GitHub-Follow-2D3748?style=for-the-badge&logo=github&logoColor=white&labelColor=1F3A5F" alt="GitHub"/></a>
+  <a href="https://deckardlong.github.io/"><img src="./assets/badges/portfolio.svg" alt="Portfolio: deckardlong.github.io" height="30"/></a>
+  <a href="https://www.linkedin.com/in/nguyen-long-280090321/"><img src="./assets/badges/linkedin.svg" alt="LinkedIn" height="30"/></a>
+  <a href="https://github.com/deckardLong"><img src="./assets/badges/github.svg" alt="GitHub" height="30"/></a>
 </p>
 
 <p align="center">
@@ -79,7 +79,7 @@ class Deckard:
 
 <p align="center">
   <a href="https://deckardlong.github.io/">
-    <img src="https://img.shields.io/badge/Visit_my_Portfolio-→_deckardlong.github.io-B08D57?style=for-the-badge&labelColor=1F3A5F" alt="Visit my portfolio"/>
+    <img src="./assets/badges/visit.svg" alt="Visit my portfolio: deckardlong.github.io" height="40"/>
   </a>
 </p>
 

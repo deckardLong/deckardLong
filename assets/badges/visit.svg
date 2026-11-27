@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="474" height="40" viewBox="0 0 474 40" role="img" aria-label="VISIT MY PORTFOLIO: DECKARDLONG.GITHUB.IO →">
+  <title>VISIT MY PORTFOLIO: DECKARDLONG.GITHUB.IO →</title>
+  <clipPath id="r"><rect width="474" height="40" rx="5"/></clipPath>
+  <g clip-path="url(#r)">
+    <rect width="228" height="40" fill="#1F3A5F"/>
+    <rect x="228" width="246" height="40" fill="#B08D57"/>
+  </g>
+  <g transform="translate(16 12)"><g fill="none" stroke="#FBF9F4" stroke-width="1.4"><circle cx="8" cy="8" r="6.6"/><ellipse cx="8" cy="8" rx="2.9" ry="6.6"/><path d="M1.6 8h12.8M2.6 4.6h10.8M2.6 11.4h10.8"/></g></g>
+  <g fill="#FBF9F4" font-family="Verdana,'Segoe UI',Arial,sans-serif" font-weight="700" font-size="13" letter-spacing="1">
+    <text x="40" y="24" textLength="172" lengthAdjust="spacingAndGlyphs">VISIT MY PORTFOLIO</text>
+    <text x="244" y="24" textLength="214" lengthAdjust="spacingAndGlyphs">DECKARDLONG.GITHUB.IO →</text>
+  </g>
+</svg>
