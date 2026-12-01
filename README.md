@@ -61,8 +61,8 @@ class Deckard:
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=deckardLong&show_icons=true&hide_border=true&bg_color=FBF9F4&title_color=1F3A5F&icon_color=B08D57&text_color=4A5568&ring_color=1F3A5F&count_private=true" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=deckardLong&layout=compact&hide_border=true&bg_color=FBF9F4&title_color=1F3A5F&text_color=4A5568&langs_count=6" alt="Top languages"/>
+  <img height="170" src="./assets/stats/overview.svg" alt="GitHub stats"/>
+  <img height="170" src="./assets/stats/languages.svg" alt="Top languages"/>
 </p>
 
 <p align="center">
