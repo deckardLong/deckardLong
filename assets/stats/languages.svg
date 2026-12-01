@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="200" viewBox="0 0 360 200" role="img" aria-label="Most Used Languages">
+  <title>Most Used Languages</title>
+  <rect x="0.5" y="0.5" width="359" height="199" rx="8" fill="#FBF9F4" stroke="#E2DACB"/>
+  <text x="25" y="38" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1F3A5F">Most Used Languages</text>
+  <defs><clipPath id="bar"><rect x="25" y="58" width="310" height="8" rx="4"/></clipPath></defs>
+  <g clip-path="url(#bar)"><rect x="25.00" y="58" width="177.61" height="8" fill="#DA5B0B"/><rect x="202.61" y="58" width="67.78" height="8" fill="#3572A5"/><rect x="270.38" y="58" width="26.60" height="8" fill="#f1e05a"/><rect x="296.99" y="58" width="25.31" height="8" fill="#3D6117"/><rect x="322.30" y="58" width="7.81" height="8" fill="#3178c6"/><rect x="330.11" y="58" width="4.89" height="8" fill="#663399"/></g>
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12">
+    <circle cx="30" cy="92" r="5" fill="#DA5B0B"/>
+    <text x="41" y="96" fill="#4A5568">Jupyter Notebook 57.29%</text>
+  </g>
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12">
+    <circle cx="205" cy="92" r="5" fill="#3572A5"/>
+    <text x="216" y="96" fill="#4A5568">Python 21.86%</text>
+  </g>
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12">
+    <circle cx="30" cy="117" r="5" fill="#f1e05a"/>
+    <text x="41" y="121" fill="#4A5568">JavaScript 8.58%</text>
+  </g>
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12">
+    <circle cx="205" cy="117" r="5" fill="#3D6117"/>
+    <text x="216" y="121" fill="#4A5568">TeX 8.17%</text>
+  </g>
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12">
+    <circle cx="30" cy="142" r="5" fill="#3178c6"/>
+    <text x="41" y="146" fill="#4A5568">TypeScript 2.52%</text>
+  </g>
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12">
+    <circle cx="205" cy="142" r="5" fill="#663399"/>
+    <text x="216" y="146" fill="#4A5568">CSS 1.58%</text>
+  </g>
+</svg>
