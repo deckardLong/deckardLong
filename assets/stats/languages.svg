@@ -3,29 +3,29 @@
   <rect x="0.5" y="0.5" width="359" height="199" rx="8" fill="#FBF9F4" stroke="#E2DACB"/>
   <text x="25" y="38" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1F3A5F">Most Used Languages</text>
   <defs><clipPath id="bar"><rect x="25" y="58" width="310" height="8" rx="4"/></clipPath></defs>
-  <g clip-path="url(#bar)"><rect x="25.00" y="58" width="199.91" height="8" fill="#DA5B0B"/><rect x="224.91" y="58" width="56.49" height="8" fill="#3572A5"/><rect x="281.40" y="58" width="22.00" height="8" fill="#f1e05a"/><rect x="303.40" y="58" width="20.93" height="8" fill="#3D6117"/><rect x="324.33" y="58" width="6.62" height="8" fill="#3178c6"/><rect x="330.94" y="58" width="4.06" height="8" fill="#663399"/></g>
+  <g clip-path="url(#bar)"><rect x="25.00" y="58" width="218.71" height="8" fill="#DA5B0B"/><rect x="243.71" y="58" width="48.04" height="8" fill="#3572A5"/><rect x="291.75" y="58" width="17.69" height="8" fill="#f1e05a"/><rect x="309.44" y="58" width="16.84" height="8" fill="#3D6117"/><rect x="326.28" y="58" width="5.32" height="8" fill="#3178c6"/><rect x="331.60" y="58" width="3.40" height="8" fill="#663399"/></g>
   <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12">
     <circle cx="30" cy="92" r="5" fill="#DA5B0B"/>
-    <text x="41" y="96" fill="#4A5568">Jupyter Notebook 64.49%</text>
+    <text x="41" y="96" fill="#4A5568">Jupyter Notebook 70.55%</text>
   </g>
   <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12">
     <circle cx="205" cy="92" r="5" fill="#3572A5"/>
-    <text x="216" y="96" fill="#4A5568">Python 18.22%</text>
+    <text x="216" y="96" fill="#4A5568">Python 15.50%</text>
   </g>
   <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12">
     <circle cx="30" cy="117" r="5" fill="#f1e05a"/>
-    <text x="41" y="121" fill="#4A5568">JavaScript 7.10%</text>
+    <text x="41" y="121" fill="#4A5568">JavaScript 5.71%</text>
   </g>
   <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12">
     <circle cx="205" cy="117" r="5" fill="#3D6117"/>
-    <text x="216" y="121" fill="#4A5568">TeX 6.75%</text>
+    <text x="216" y="121" fill="#4A5568">TeX 5.43%</text>
   </g>
   <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12">
     <circle cx="30" cy="142" r="5" fill="#3178c6"/>
-    <text x="41" y="146" fill="#4A5568">TypeScript 2.13%</text>
+    <text x="41" y="146" fill="#4A5568">TypeScript 1.72%</text>
   </g>
   <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12">
     <circle cx="205" cy="142" r="5" fill="#663399"/>
-    <text x="216" y="146" fill="#4A5568">CSS 1.31%</text>
+    <text x="216" y="146" fill="#4A5568">CSS 1.10%</text>
   </g>
 </svg>
